@@ -1,3 +1,4 @@
+[ssh](ssh://pi@192.168.0.192/)
 ## Sprinklers
 [Sprinkler Control](http://192.168.0.192:8080/)
 
